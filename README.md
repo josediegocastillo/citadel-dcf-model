@@ -1,5 +1,13 @@
 # DCF Valuation Model
 
+> 🚧 **Work in progress.** This model is unfinished and still being built out. Some sheets (such as *Source of Info*) are incomplete, and the numbers and assumptions are subject to change.
+
+## About this project
+
+I plan to switch to a finance degree next year. This model is my practice in applying valuation methods to a real company's financials, so that I'm ready to use them in real-world work.
+
+## Overview
+
 An Excel discounted cash flow (DCF) model of Costco Wholesale (COST), built from its FY2019–FY2021 10-K financial statements and projected through FY2026.
 
 **File:** [`model/DCF_Model.xlsx`](model/DCF_Model.xlsx)
@@ -38,3 +46,9 @@ The `DCF complete` sheet also has a sensitivity table of implied share price acr
 - Levered beta: 0.70
 - Tax rate: 21%
 - Diluted shares outstanding: 444.3M
+
+## Status / to do
+
+- [ ] Fill in the *Source of Info* sheet with data sources
+- [ ] Review and refine forecast assumptions
+- [ ] Clean up formatting and labels

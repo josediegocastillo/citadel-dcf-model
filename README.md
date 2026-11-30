@@ -51,4 +51,5 @@ The `DCF complete` sheet also has a sensitivity table of implied share price acr
 
 - [ ] Fill in the *Source of Info* sheet with data sources
 - [ ] Review and refine forecast assumptions
+- [x] Fix "Capital Expenditures" typo
 - [ ] Clean up formatting and labels
